@@ -95,7 +95,6 @@ Most FS/bash tools resolve these; path selectors: `read` docs.{% if "read" in to
 {% if toolInfo %}
 {% if toolListMode %}
 # Tool Inventory
-
 {% for tool in toolInfo sep ", " %}{{ tool.name }}{% endfor %}
 {% else %}
 {{toolInventory}}
